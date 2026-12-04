@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1a22"/>
+      <stop offset="1" stop-color="#04080c"/>
+    </linearGradient>
+    <linearGradient id="front2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c2f3a"/>
+      <stop offset="1" stop-color="#101d25"/>
+    </linearGradient>
+    <linearGradient id="top2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#27414f"/>
+      <stop offset="1" stop-color="#16262f"/>
+    </linearGradient>
+    <linearGradient id="side2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101d25"/>
+      <stop offset="1" stop-color="#081016"/>
+    </linearGradient>
+    <linearGradient id="ribbon2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e6a8"/>
+      <stop offset="1" stop-color="#00a3c4"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.35" r="0.6">
+      <stop offset="0" stop-color="#00e6a8" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#00e6a8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="900" height="900" fill="url(#bg2)"/>
+  <circle cx="450" cy="330" r="330" fill="url(#glow2)"/>
+  <g stroke="#ffffff" stroke-opacity="0.03" stroke-width="1">
+    <path d="M0 150H900M0 300H900M0 450H900M0 600H900M0 750H900M150 0V900M300 0V900M450 0V900M600 0V900M750 0V900"/>
+  </g>
+
+  <g transform="translate(450 400)">
+    <path d="M-230 -110 L0 -215 L230 -110 L0 -5 Z" fill="url(#top2)"/>
+    <path d="M-230 -110 L0 -5 L0 215 L-230 110 Z" fill="url(#front2)"/>
+    <path d="M230 -110 L0 -5 L0 215 L230 110 Z" fill="url(#side2)"/>
+    <path d="M-230 -110 L0 -215 L230 -110 L0 -5 Z" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="2"/>
+    <path d="M-30 -207 L200 -110 L200 100 L-30 -5 Z" fill="url(#ribbon2)" opacity="0.95"/>
+    <path d="M-230 -110 L-30 -207 L-30 5 L-230 110 Z" fill="url(#ribbon2)" opacity="0.55"/>
+    <path d="M0 -215 L0 215" stroke="#04080c" stroke-opacity="0.3" stroke-width="2"/>
+    <circle cx="60" cy="80" r="104" fill="#04080c" fill-opacity="0.78" stroke="#00e6a8" stroke-opacity="0.5" stroke-width="3"/>
+    <text x="60" y="140" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="170" font-weight="900" fill="#00e6a8">?</text>
+  </g>
+
+  <text x="450" y="735" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="6" fill="#00e6a8">MYSTERY BOX</text>
+  <text x="450" y="788" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="800" fill="#e2e8f0">БУТСЫ PRO</text>
+  <text x="450" y="832" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#7c8a9c">1 пара бутсов топ-бренда · размер на выбор</text>
+</svg>

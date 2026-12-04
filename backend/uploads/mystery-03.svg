@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1408"/>
+      <stop offset="1" stop-color="#07060a"/>
+    </linearGradient>
+    <linearGradient id="front3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2e17"/>
+      <stop offset="1" stop-color="#241c0f"/>
+    </linearGradient>
+    <linearGradient id="top3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4d3d1f"/>
+      <stop offset="1" stop-color="#2c2212"/>
+    </linearGradient>
+    <linearGradient id="side3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241c0f"/>
+      <stop offset="1" stop-color="#140f08"/>
+    </linearGradient>
+    <linearGradient id="ribbon3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd54a"/>
+      <stop offset="1" stop-color="#ff9f1a"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx="0.5" cy="0.35" r="0.6">
+      <stop offset="0" stop-color="#ffb020" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#ffb020" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="900" height="900" fill="url(#bg3)"/>
+  <circle cx="450" cy="330" r="330" fill="url(#glow3)"/>
+  <g stroke="#ffffff" stroke-opacity="0.03" stroke-width="1">
+    <path d="M0 150H900M0 300H900M0 450H900M0 600H900M0 750H900M150 0V900M300 0V900M450 0V900M600 0V900M750 0V900"/>
+  </g>
+
+  <g transform="translate(450 400)">
+    <path d="M-250 -120 L0 -235 L250 -120 L0 -5 Z" fill="url(#top3)"/>
+    <path d="M-250 -120 L0 -5 L0 235 L-250 120 Z" fill="url(#front3)"/>
+    <path d="M250 -120 L0 -5 L0 235 L250 120 Z" fill="url(#side3)"/>
+    <path d="M-250 -120 L0 -235 L250 -120 L0 -5 Z" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>
+    <path d="M-32 -227 L215 -120 L215 110 L-32 -5 Z" fill="url(#ribbon3)" opacity="0.95"/>
+    <path d="M-250 -120 L-32 -227 L-32 5 L-250 120 Z" fill="url(#ribbon3)" opacity="0.55"/>
+    <path d="M0 -235 L0 235" stroke="#07060a" stroke-opacity="0.3" stroke-width="2"/>
+    <circle cx="65" cy="90" r="110" fill="#07060a" fill-opacity="0.78" stroke="#ffd54a" stroke-opacity="0.55" stroke-width="3"/>
+    <text x="65" y="153" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="180" font-weight="900" fill="#ffd54a">?</text>
+    <circle cx="-150" cy="-30" r="34" fill="none" stroke="#ffd54a" stroke-opacity="0.5" stroke-width="4"/>
+    <path d="M-150 -55l16 11-6 19h-20l-6-19z" fill="#ffd54a" fill-opacity="0.7"/>
+  </g>
+
+  <text x="450" y="735" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="6" fill="#ffd54a">MEGA BOX</text>
+  <text x="450" y="788" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="800" fill="#e2e8f0">ПОЛНЫЙ КОМПЛЕКТ</text>
+  <text x="450" y="832" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#7c8a9c">футболка + бутсы + мяч · лучшая выгода</text>
+</svg>

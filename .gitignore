@@ -1,0 +1,25 @@
+# Зависимости
+node_modules/
+dist/
+dist-ssr/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Окружение и секреты
+.env
+*.local
+
+# Базы данных
+*.db
+*.sqlite3
+
+# Tooling
+.vite/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Kilo Agent Manager
+.kilo/

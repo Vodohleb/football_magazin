@@ -1,0 +1,774 @@
+[
+  {
+    "category": "futbolki",
+    "name": "Футболка игровая Nike F.C. Barcelona 2026/27 Stadium Home Dri-FIT T-Shirt",
+    "brand": "Nike",
+    "price": 10399,
+    "old_price": 12999,
+    "sizes": [
+      "S"
+    ],
+    "image": "/uploads/fm-ii1872_683_01.jpg",
+    "description": "Игровая футболка Nike. Дышащая ткань и комфортная посадка для матчей и тренировок. Скидка 20%."
+  },
+  {
+    "category": "futbolki",
+    "name": "Футболка игровая adidas Arsenal FC 26/27 Away Jersey",
+    "brand": "adidas",
+    "price": 12999,
+    "old_price": null,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/uploads/fm-jz3160_01.jpg",
+    "description": "Игровая футболка adidas. Дышащая ткань и комфортная посадка для матчей и тренировок."
+  },
+  {
+    "category": "futbolki",
+    "name": "Футболка игровая adidas F.C. Liverpool 26/27 Third Jersey",
+    "brand": "adidas",
+    "price": 12999,
+    "old_price": null,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/uploads/fm-ka6855_01.jpg",
+    "description": "Игровая футболка adidas. Дышащая ткань и комфортная посадка для матчей и тренировок."
+  },
+  {
+    "category": "futbolki",
+    "name": "Футболка игровая adidas F.C. Real Madrid 26/27 Third Jersey",
+    "brand": "adidas",
+    "price": 12999,
+    "old_price": null,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/uploads/fm-ia7520_01.jpg",
+    "description": "Игровая футболка adidas. Дышащая ткань и комфортная посадка для матчей и тренировок."
+  },
+  {
+    "category": "futbolki",
+    "name": "Футболка игровая adidas FC Arsenal 26/27 Third Jersey",
+    "brand": "adidas",
+    "price": 12999,
+    "old_price": null,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/uploads/fm-kq6512_01.jpg",
+    "description": "Игровая футболка adidas. Дышащая ткань и комфортная посадка для матчей и тренировок."
+  },
+  {
+    "category": "futbolki",
+    "name": "Футболка игровая adidas Liverpool FC 26/27 Away Jersey",
+    "brand": "adidas",
+    "price": 12999,
+    "old_price": null,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/uploads/fm-ka6860_01.jpg",
+    "description": "Игровая футболка adidas. Дышащая ткань и комфортная посадка для матчей и тренировок."
+  },
+  {
+    "category": "futbolki",
+    "name": "Футболка игровая adidas Manchester United 26/27 Away Jersey",
+    "brand": "adidas",
+    "price": 12999,
+    "old_price": null,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/uploads/fm-ka6861_01.jpg",
+    "description": "Игровая футболка adidas. Дышащая ткань и комфортная посадка для матчей и тренировок."
+  },
+  {
+    "category": "futbolki",
+    "name": "Футболка игровая adidas Real Madrid 26/27 Away Jersey",
+    "brand": "adidas",
+    "price": 12999,
+    "old_price": null,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/uploads/fm-jz7205_01.jpg",
+    "description": "Игровая футболка adidas. Дышащая ткань и комфортная посадка для матчей и тренировок."
+  },
+  {
+    "category": "detskaya-forma",
+    "name": "Футболка игровая детская adidas Arsenal FC 26/27 Away Jersey",
+    "brand": "adidas",
+    "price": 8199,
+    "old_price": null,
+    "sizes": [
+      "140",
+      "152",
+      "164",
+      "176"
+    ],
+    "image": "/uploads/fm-kb9963_01.jpg",
+    "description": "Детская игровая футболка adidas. Лёгкая, прочная и приятная к телу."
+  },
+  {
+    "category": "detskaya-forma",
+    "name": "Футболка игровая детская adidas F.C. Liverpool 26/27 Third Jersey",
+    "brand": "adidas",
+    "price": 8199,
+    "old_price": null,
+    "sizes": [
+      "140",
+      "152",
+      "164",
+      "176"
+    ],
+    "image": "/uploads/fm-kb8284_01.jpg",
+    "description": "Детская игровая футболка adidas. Лёгкая, прочная и приятная к телу."
+  },
+  {
+    "category": "detskaya-forma",
+    "name": "Футболка игровая детская adidas F.C. Real Madrid 26/27 Third Jersey",
+    "brand": "adidas",
+    "price": 8199,
+    "old_price": null,
+    "sizes": [
+      "140",
+      "152",
+      "164",
+      "176"
+    ],
+    "image": "/uploads/fm-kc3966_01.jpg",
+    "description": "Детская игровая футболка adidas. Лёгкая, прочная и приятная к телу."
+  },
+  {
+    "category": "detskaya-forma",
+    "name": "Футболка игровая детская adidas FC Arsenal 26/27 Third Jersey",
+    "brand": "adidas",
+    "price": 8199,
+    "old_price": null,
+    "sizes": [
+      "140",
+      "152",
+      "164",
+      "176"
+    ],
+    "image": "/uploads/fm-kb9958_01.jpg",
+    "description": "Детская игровая футболка adidas. Лёгкая, прочная и приятная к телу."
+  },
+  {
+    "category": "detskaya-forma",
+    "name": "Футболка игровая детская adidas Liverpool FC 26/27 Away Jersey",
+    "brand": "adidas",
+    "price": 8199,
+    "old_price": null,
+    "sizes": [
+      "140",
+      "152",
+      "164",
+      "176"
+    ],
+    "image": "/uploads/fm-kb8302_01.jpg",
+    "description": "Детская игровая футболка adidas. Лёгкая, прочная и приятная к телу."
+  },
+  {
+    "category": "detskaya-forma",
+    "name": "Футболка игровая детская adidas Real Madrid 26/27 Away Jersey",
+    "brand": "adidas",
+    "price": 8199,
+    "old_price": null,
+    "sizes": [
+      "164",
+      "176"
+    ],
+    "image": "/uploads/fm-kc3991_01.jpg",
+    "description": "Детская игровая футболка adidas. Лёгкая, прочная и приятная к телу."
+  },
+  {
+    "category": "butsy",
+    "name": "Футбольные бутсы Nike Phantom 6 High Club FG/MG",
+    "brand": "Nike",
+    "price": 6959,
+    "old_price": 8699,
+    "sizes": [
+      "35,5",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "image": "/uploads/fm-hq2275_003_1.jpg",
+    "description": "Игровые бутсы Nike. Лёгкая подошва, надёжное сцепление и точный контакт с мячом. Скидка 20%."
+  },
+  {
+    "category": "butsy",
+    "name": "Футбольные бутсы Nike Phantom 6 Low Academy FG/MG",
+    "brand": "Nike",
+    "price": 9439,
+    "old_price": 11799,
+    "sizes": [
+      "44"
+    ],
+    "image": "/uploads/fm-hj4564_446_1.jpg",
+    "description": "Игровые бутсы Nike. Лёгкая подошва, надёжное сцепление и точный контакт с мячом. Скидка 20%."
+  },
+  {
+    "category": "butsy",
+    "name": "Футбольные бутсы Nike Phantom 6 Low Elite FG",
+    "brand": "Nike",
+    "price": 28799,
+    "old_price": 35999,
+    "sizes": [
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "image": "/uploads/fm-io8444_661_001.jpg",
+    "description": "Игровые бутсы Nike. Лёгкая подошва, надёжное сцепление и точный контакт с мячом. Скидка 20%."
+  },
+  {
+    "category": "butsy",
+    "name": "Футбольные бутсы Nike Tiempo Ligera Pro AG",
+    "brand": "Nike",
+    "price": 15599,
+    "old_price": 19499,
+    "sizes": [
+      "40",
+      "41",
+      "41,5",
+      "42",
+      "43",
+      "43,5",
+      "44",
+      "44,5",
+      "45",
+      "47"
+    ],
+    "image": "/uploads/fm-io9609_146_1.jpg",
+    "description": "Игровые бутсы Nike. Лёгкая подошва, надёжное сцепление и точный контакт с мячом. Скидка 20%."
+  },
+  {
+    "category": "butsy",
+    "name": "Футбольные бутсы Nike Tiempo Ligera Pro FG",
+    "brand": "Nike",
+    "price": 15599,
+    "old_price": 19499,
+    "sizes": [
+      "39",
+      "39,5",
+      "40",
+      "41",
+      "41,5",
+      "42",
+      "43",
+      "43,5",
+      "44",
+      "44,5",
+      "45",
+      "46",
+      "47"
+    ],
+    "image": "/uploads/fm-hq3158_146_1.jpg",
+    "description": "Игровые бутсы Nike. Лёгкая подошва, надёжное сцепление и точный контакт с мячом. Скидка 20%."
+  },
+  {
+    "category": "butsy",
+    "name": "Футбольные бутсы Nike Tiempo Maestro Academy FG/MG",
+    "brand": "Nike",
+    "price": 8959,
+    "old_price": 11199,
+    "sizes": [
+      "35,5",
+      "39,5",
+      "40",
+      "41",
+      "41,5",
+      "42",
+      "43",
+      "43,5",
+      "44",
+      "44,5",
+      "45",
+      "46",
+      "47"
+    ],
+    "image": "/uploads/fm-ib1600_146_1.jpg",
+    "description": "Игровые бутсы Nike. Лёгкая подошва, надёжное сцепление и точный контакт с мячом. Скидка 20%."
+  },
+  {
+    "category": "butsy",
+    "name": "Футбольные бутсы Nike Tiempo Maestro Elite LV8 FG",
+    "brand": "Nike",
+    "price": 27199,
+    "old_price": 33999,
+    "sizes": [
+      "41",
+      "41,5",
+      "44,5",
+      "45"
+    ],
+    "image": "/uploads/fm-if4098_084_1.jpg",
+    "description": "Игровые бутсы Nike. Лёгкая подошва, надёжное сцепление и точный контакт с мячом. Скидка 20%."
+  },
+  {
+    "category": "butsy",
+    "name": "Футбольные бутсы Nike Zoom Mercurial Vapor 16 Pro 'Vini Jr' FG",
+    "brand": "Nike",
+    "price": 17599,
+    "old_price": 21999,
+    "sizes": [
+      "41,5",
+      "42",
+      "44"
+    ],
+    "image": "/uploads/fm-io9813_640_1.jpg",
+    "description": "Игровые бутсы Nike. Лёгкая подошва, надёжное сцепление и точный контакт с мячом. Скидка 20%."
+  },
+  {
+    "category": "butsy",
+    "name": "Футбольные бутсы adidas F50 Hyperfast Elite FG",
+    "brand": "adidas",
+    "price": 27439,
+    "old_price": 34299,
+    "sizes": [
+      "35,5",
+      "36",
+      "36,5",
+      "37",
+      "37,5",
+      "38",
+      "38,5",
+      "39",
+      "40",
+      "40,5",
+      "41",
+      "42",
+      "42,5",
+      "43",
+      "44",
+      "44,5",
+      "45",
+      "46",
+      "46,5",
+      "47"
+    ],
+    "image": "/uploads/fm-kj3432_1.jpg",
+    "description": "Игровые бутсы adidas. Лёгкая подошва, надёжное сцепление и точный контакт с мячом. Скидка 20%."
+  },
+  {
+    "category": "butsy",
+    "name": "Футбольные бутсы adidas F50 Hyperfast Elite SG",
+    "brand": "adidas",
+    "price": 27439,
+    "old_price": 34299,
+    "sizes": [
+      "38",
+      "38,5",
+      "39",
+      "40",
+      "40,5",
+      "41",
+      "42",
+      "42,5",
+      "43",
+      "44",
+      "44,5",
+      "45",
+      "46",
+      "46,5",
+      "47"
+    ],
+    "image": "/uploads/fm-kj6084_1.jpg",
+    "description": "Игровые бутсы adidas. Лёгкая подошва, надёжное сцепление и точный контакт с мячом. Скидка 20%."
+  },
+  {
+    "category": "butsy",
+    "name": "Футбольные бутсы adidas F50 Hyperfast League AG",
+    "brand": "adidas",
+    "price": 8879,
+    "old_price": 11099,
+    "sizes": [
+      "35,5",
+      "38,5",
+      "39",
+      "40",
+      "40,5",
+      "41",
+      "42",
+      "42,5",
+      "43",
+      "44",
+      "44,5",
+      "45",
+      "46,5",
+      "47"
+    ],
+    "image": "/uploads/fm-hp7167_1.jpg",
+    "description": "Игровые бутсы adidas. Лёгкая подошва, надёжное сцепление и точный контакт с мячом. Скидка 20%."
+  },
+  {
+    "category": "butsy",
+    "name": "Футбольные бутсы детские adidas F50 Hyperfast Elite Laceless FG",
+    "brand": "adidas",
+    "price": 14639,
+    "old_price": 18299,
+    "sizes": [
+      "27",
+      "27,5",
+      "28",
+      "29",
+      "29,5",
+      "30",
+      "30,5",
+      "31",
+      "32",
+      "32,5",
+      "34",
+      "35",
+      "35,5",
+      "36",
+      "36,5",
+      "37",
+      "37,5"
+    ],
+    "image": "/uploads/fm-kk1312_1.jpg",
+    "description": "Игровые бутсы adidas. Лёгкая подошва, надёжное сцепление и точный контакт с мячом. Скидка 20%."
+  },
+  {
+    "category": "myachi",
+    "name": "Мяч футбольный Kelme T3000 РПЛ 2026/27 (FIFA Quality Pro) в подарочной упаковке",
+    "brand": "Kelme",
+    "price": 10990,
+    "old_price": null,
+    "sizes": [
+      "5"
+    ],
+    "image": "/uploads/fm-korobka_2.jpg",
+    "description": "Матчевый мяч Kelme. Стабильный полёт, прочное покрытие и точное касание."
+  },
+  {
+    "category": "myachi",
+    "name": "Мяч футбольный Nike Academy Elite",
+    "brand": "Nike",
+    "price": 6719,
+    "old_price": 8399,
+    "sizes": [
+      "5"
+    ],
+    "image": "/uploads/fm-hv6281_100_01.jpg",
+    "description": "Матчевый мяч Nike. Стабильный полёт, прочное покрытие и точное касание. Скидка 20%."
+  },
+  {
+    "category": "myachi",
+    "name": "Мяч футбольный Puma Stellar NITRO Ultimate LaLiga (FIFA Quality Pro)",
+    "brand": "Puma",
+    "price": 12593,
+    "old_price": 17990,
+    "sizes": [
+      "5"
+    ],
+    "image": "/uploads/fm-08507801_01.jpg",
+    "description": "Матчевый мяч Puma. Стабильный полёт, прочное покрытие и точное касание. Скидка 30%."
+  },
+  {
+    "category": "myachi",
+    "name": "Мяч футбольный Puma Stellar Nitro Ultimate Premier League Reactivity (FIFA Quality Pro)",
+    "brand": "Puma",
+    "price": 12593,
+    "old_price": 17990,
+    "sizes": [
+      "5"
+    ],
+    "image": "/uploads/fm-08507501_01.jpg",
+    "description": "Матчевый мяч Puma. Стабильный полёт, прочное покрытие и точное касание. Скидка 30%."
+  },
+  {
+    "category": "myachi",
+    "name": "Мяч футбольный Puma Stellar Nitro Ultimate Serie A (FIFA Quality Pro)",
+    "brand": "Puma",
+    "price": 12593,
+    "old_price": 17990,
+    "sizes": [
+      "5"
+    ],
+    "image": "/uploads/fm-08508101_01.jpg",
+    "description": "Матчевый мяч Puma. Стабильный полёт, прочное покрытие и точное касание. Скидка 30%."
+  },
+  {
+    "category": "myachi",
+    "name": "Мяч футбольный adidas UEFA Champions League 26/27 League Boxed Ball (FIFA Quality)",
+    "brand": "adidas",
+    "price": 5999,
+    "old_price": null,
+    "sizes": [
+      "4",
+      "5"
+    ],
+    "image": "/uploads/fm-ke9771_01.jpg",
+    "description": "Матчевый мяч adidas. Стабильный полёт, прочное покрытие и точное касание."
+  },
+  {
+    "category": "myachi",
+    "name": "Мяч футбольный adidas UEFA Champions League 26/27 Pro Winter Ball (FIFA Quality Pro)",
+    "brand": "adidas",
+    "price": 18999,
+    "old_price": null,
+    "sizes": [
+      "5"
+    ],
+    "image": "/uploads/fm-ke9769_01.jpg",
+    "description": "Матчевый мяч adidas. Стабильный полёт, прочное покрытие и точное касание."
+  },
+  {
+    "category": "myachi",
+    "name": "Мяч футбольный adidas UEFA Champions League Competition Winter (FIFA Quality Pro)",
+    "brand": "adidas",
+    "price": 7999,
+    "old_price": null,
+    "sizes": [
+      "4",
+      "5"
+    ],
+    "image": "/uploads/fm-ku9575_01.jpg",
+    "description": "Матчевый мяч adidas. Стабильный полёт, прочное покрытие и точное касание."
+  },
+  {
+    "category": "vratskaya-ekipirovka",
+    "name": "Перчатки вратарские Nike Dynamic Fit Goalkeeper Gloves",
+    "brand": "Nike",
+    "price": 8899,
+    "old_price": null,
+    "sizes": [
+      "8",
+      "9"
+    ],
+    "image": "/uploads/fm-if8194_458_01.jpg",
+    "description": "Вратарские перчатки Nike. Надёжный хват и защита кисти."
+  },
+  {
+    "category": "vratskaya-ekipirovka",
+    "name": "Перчатки вратарские Nike Goalkeeper Football Gloves Match",
+    "brand": "Nike",
+    "price": 4199,
+    "old_price": null,
+    "sizes": [
+      "11"
+    ],
+    "image": "/uploads/fm-hq0257_100_01.jpg",
+    "description": "Вратарские перчатки Nike. Надёжный хват и защита кисти."
+  },
+  {
+    "category": "vratskaya-ekipirovka",
+    "name": "Перчатки вратарские Nike Grip3 Goalkeeper Gloves",
+    "brand": "Nike",
+    "price": 9699,
+    "old_price": null,
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": "/uploads/fm-hq0256_458_01.jpg",
+    "description": "Вратарские перчатки Nike. Надёжный хват и защита кисти."
+  },
+  {
+    "category": "vratskaya-ekipirovka",
+    "name": "Перчатки вратарские Nike Vapor Dynamic Fit Goalkeeper Gloves",
+    "brand": "Nike",
+    "price": 13749,
+    "old_price": 24999,
+    "sizes": [
+      "10"
+    ],
+    "image": "/uploads/fm-fd5766_628_1.jpg",
+    "description": "Вратарские перчатки Nike. Надёжный хват и защита кисти. Скидка 45%."
+  },
+  {
+    "category": "vratskaya-ekipirovka",
+    "name": "Перчатки вратарские Nike Vapor Grip3 Goalkeeper Gloves",
+    "brand": "Nike",
+    "price": 15999,
+    "old_price": null,
+    "sizes": [
+      "7",
+      "8",
+      "8,5",
+      "9",
+      "9,5",
+      "10"
+    ],
+    "image": "/uploads/fm-hq0304_458_01.jpg",
+    "description": "Вратарские перчатки Nike. Надёжный хват и защита кисти."
+  },
+  {
+    "category": "vratskaya-ekipirovka",
+    "name": "Перчатки вратарские Puma Future Ultimate NC",
+    "brand": "Puma",
+    "price": 8745,
+    "old_price": 17490,
+    "sizes": [
+      "11"
+    ],
+    "image": "/uploads/fm-04184101_1.jpg",
+    "description": "Вратарские перчатки Puma. Надёжный хват и защита кисти. Скидка 50%."
+  },
+  {
+    "category": "aksessuary",
+    "name": "Мешок для обуви Nike Academy Gymsack",
+    "brand": "Nike",
+    "price": 3199,
+    "old_price": null,
+    "sizes": [],
+    "image": "/uploads/fm-da5435_852_01.jpg",
+    "description": "Спортивный аксессуар Nike для тренировок, поездок и хранения экипировки."
+  },
+  {
+    "category": "aksessuary",
+    "name": "Мешок для обуви Puma Phase Gym Sack",
+    "brand": "Puma",
+    "price": 1490,
+    "old_price": null,
+    "sizes": [],
+    "image": "/uploads/fm-09116302_01_1.jpg",
+    "description": "Спортивный аксессуар Puma для тренировок, поездок и хранения экипировки."
+  },
+  {
+    "category": "aksessuary",
+    "name": "Мешок для обуви Puma Premier League Gym Sack",
+    "brand": "Puma",
+    "price": 1990,
+    "old_price": null,
+    "sizes": [],
+    "image": "/uploads/fm-09301801_01_100.jpg",
+    "description": "Спортивный аксессуар Puma для тренировок, поездок и хранения экипировки."
+  },
+  {
+    "category": "aksessuary",
+    "name": "Сумка Nike Aura Cross-Body",
+    "brand": "Nike",
+    "price": 5299,
+    "old_price": null,
+    "sizes": [],
+    "image": "/uploads/fm-hf7038_013_01.jpg",
+    "description": "Спортивный аксессуар Nike для тренировок, поездок и хранения экипировки."
+  },
+  {
+    "category": "aksessuary",
+    "name": "Сумка Nike Heritage Total 90 Cross-Body",
+    "brand": "Nike",
+    "price": 3999,
+    "old_price": null,
+    "sizes": [],
+    "image": "/uploads/fm-ih7551_010_01.jpg",
+    "description": "Спортивный аксессуар Nike для тренировок, поездок и хранения экипировки."
+  },
+  {
+    "category": "aksessuary",
+    "name": "Сумка Puma teamGOAL Teambag M BC",
+    "brand": "Puma",
+    "price": 4543,
+    "old_price": 6490,
+    "sizes": [],
+    "image": "/uploads/fm-09023601_1.jpg",
+    "description": "Спортивный аксессуар Puma для тренировок, поездок и хранения экипировки. Скидка 30%."
+  },
+  {
+    "category": "aksessuary",
+    "name": "Сумка adidas Tiro Primegreen Duffel Large",
+    "brand": "adidas",
+    "price": 4200,
+    "old_price": 5999,
+    "sizes": [],
+    "image": "/uploads/fm-gh7264_1.jpg",
+    "description": "Спортивный аксессуар adidas для тренировок, поездок и хранения экипировки. Скидка 30%."
+  },
+  {
+    "category": "aksessuary",
+    "name": "Сумка для обуви Nike Academy",
+    "brand": "Nike",
+    "price": 3599,
+    "old_price": null,
+    "sizes": [],
+    "image": "/uploads/fm-dc2648_852_01.jpg",
+    "description": "Спортивный аксессуар Nike для тренировок, поездок и хранения экипировки."
+  },
+  {
+    "category": "aksessuary",
+    "name": "Сумка для обуви adidas Pedator Shoebag",
+    "brand": "adidas",
+    "price": 1759,
+    "old_price": 2199,
+    "sizes": [],
+    "image": "/uploads/fm-kr8344_01.jpg",
+    "description": "Спортивный аксессуар adidas для тренировок, поездок и хранения экипировки. Скидка 20%."
+  },
+  {
+    "category": "aksessuary",
+    "name": "Сумка на колесах Kelme Big Trolley Bag Large",
+    "brand": "Kelme",
+    "price": 17247,
+    "old_price": 21559,
+    "sizes": [],
+    "image": "/uploads/fm-k15s959a_000_4.jpg",
+    "description": "Спортивный аксессуар Kelme для тренировок, поездок и хранения экипировки. Скидка 20%."
+  },
+  {
+    "category": "aksessuary",
+    "name": "Сумка на колёсах adidas Trolley Small",
+    "brand": "adidas",
+    "price": 19279,
+    "old_price": 24099,
+    "sizes": [],
+    "image": "/uploads/fm-ib2678_01.jpg",
+    "description": "Спортивный аксессуар adidas для тренировок, поездок и хранения экипировки. Скидка 20%."
+  },
+  {
+    "category": "aksessuary",
+    "name": "Сумка на пояс Nike Commute Cross-Body",
+    "brand": "Nike",
+    "price": 3999,
+    "old_price": null,
+    "sizes": [],
+    "image": "/uploads/fm-fz6133_011_01.jpg",
+    "description": "Спортивный аксессуар Nike для тренировок, поездок и хранения экипировки."
+  },
+  {
+    "category": "aksessuary",
+    "name": "Сумка через плечо Nike Elemental Premium Crossbody",
+    "brand": "Nike",
+    "price": 4299,
+    "old_price": null,
+    "sizes": [],
+    "image": "/uploads/fm-dn2557_010_1.jpg",
+    "description": "Спортивный аксессуар Nike для тренировок, поездок и хранения экипировки."
+  }
+]

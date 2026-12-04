@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#0f141b" />
+  <g fill="none" stroke="#2b3644" stroke-width="6">
+    <path d="M140 96h120l40 34-30 22v130a16 16 0 0 1-16 16H146a16 16 0 0 1-16-16V152l-30-22z" />
+    <path d="M130 152h140" />
+  </g>
+  <circle cx="200" cy="240" r="30" fill="none" stroke="#c8ff1a" stroke-width="6" opacity=".65" />
+  <text
+    x="200"
+    y="330"
+    text-anchor="middle"
+    fill="#3d4a5a"
+    font-family="Arial, sans-serif"
+    font-size="20"
+    font-weight="700"
+  >
+    FOOTBALL SHOP
+  </text>
+</svg>
